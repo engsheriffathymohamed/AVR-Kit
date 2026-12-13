@@ -56,4 +56,10 @@ Open `avr-kit.kicad_pro` in KiCad 10. For the 3D view, tick **Use board stackup 
 
 ## 3D models
 
-The models in `avr-kit.3dshapes/` were made for this project: the axial resistors with colour bands and the Bourns 3386P trimmer are simplified drawings, and the LCD and green LED models are recoloured copies of models from the KiCad library (CC-BY-SA 4.0 with the KiCad library exception).
+The models in `avr-kit.3dshapes/` were made for this project: the axial resistors with colour bands and the Bourns 3386P trimmer are simplified drawings, and the LCD and green LED models are recoloured copies of models from the KiCad library.
+
+## License
+
+This project is released under the [MIT License](LICENSE).
+
+The exception is the recoloured copies of KiCad library models in `avr-kit.3dshapes/` (`WC1602A_*.step` and `LED_D5.0mm_green.step`). They are derived from the KiCad libraries and stay under the KiCad library licence, CC-BY-SA 4.0 with the KiCad library exception.
