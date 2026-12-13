@@ -44,7 +44,7 @@
 			)
 			(layer "F.Mask"
 				(type "Top Solder Mask")
-				(color "#0B6B33D4")
+				(color "Red")
 				(thickness 0.01)
 			)
 			(layer "F.Cu"
@@ -65,7 +65,7 @@
 			)
 			(layer "B.Mask"
 				(type "Bottom Solder Mask")
-				(color "#0B6B33D4")
+				(color "Red")
 				(thickness 0.01)
 			)
 			(layer "B.Paste"
