@@ -2,7 +2,7 @@
 
 A through-hole ATmega328P trainer board, designed in KiCad 10 by Sherif Fathy.
 
-![AVR Kit, 3D view](avr-kit-isometric.png)
+![AVR Kit, 3D view](avr-kit-3d-red.png)
 
 ## What is on the board
 
