@@ -1,0 +1,11 @@
+# Working drafts, trial renders and check reports
+vector-drafts/
+
+# KiCad local state, backups and caches
+*.kicad_prl
+*-backups/
+fp-info-cache
+*.lck
+~*
+_autosave-*
+*.bak

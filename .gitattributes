@@ -1,0 +1,9 @@
+# Keep KiCad and model files byte-for-byte as KiCad wrote them
+*.kicad_pro -text
+*.kicad_sch -text
+*.kicad_pcb -text
+*.net -text
+*.step -text
+*.wrl -text
+*.png binary
+*.pdf binary
